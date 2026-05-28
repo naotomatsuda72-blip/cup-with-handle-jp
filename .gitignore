@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated market data can be recreated from scripts.
+data/raw/
+data/processed/
+reports/detections/
+reports/history/
+
+# Keep only intentionally published charts in git.
+reports/charts/*.html
+!reports/charts/7203_T_history_tabs.html
+
